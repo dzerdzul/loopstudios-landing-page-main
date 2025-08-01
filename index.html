@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,300;1,300&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+
+    <title>Frontend Mentor | Loopstudios landing page</title>
+</head>
+<body>
+<header class="header">
+    <div class="header__container">
+        <a class="header__link" href="#">
+            <img class="logo" src="images/logo.svg" alt="loopstudios home">
+        </a>
+        <button type="button" class="header__button" aria-label="menu" aria-expanded="false"
+                aria-controls="main-navigation"></button>
+        <nav id="main-navigation" class="header__navigation navigation" aria-label="main menu" data-visible="false">
+            <ul class="navigation__list">
+                <li class="navigation__item">
+                    <a class="link navigation__link" href="#" aria-current="page">About</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="link navigation__link" href="#">Careers</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="link navigation__link" href="#">Events</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="link navigation__link" href="#">Products</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="link navigation__link" href="#">Support</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <h1 class="header__title font-josefin">
+        Immersive experiences that deliver
+    </h1>
+</header>
+<main class="main">
+    <div class="main__content content">
+        <img class="image-vr" src="images/desktop/image-interactive.jpg" alt="" height="500" width="731"/>
+        <div class="content__text">
+            <h2 class="title title_margin-bottom_small font-josefin">
+                The leader in interactive VR
+            </h2>
+            <p class="paragraph">
+                Founded in 2011, Loopstudios has been producing world-class virtual reality
+                projects for some of the best companies around the globe. Our award-winning
+                creations have transformed businesses through digital experiences that bind
+                to their brand.
+            </p>
+        </div>
+    </div>
+    <section class="main__cards cards" aria-labelledby="cards-title">
+        <h2 id="cards-title" class="cards__title title font-josefin">
+            Our creations
+        </h2>
+        <button type="button" class="cards__button button">See all</button>
+        <div class="cards__container">
+            <a href="#" class="cards__item">
+                <span class="cards__text font-josefin">Deep <br> earth</span>
+            </a>
+            <a href="#" class="cards__item">
+                <span class="cards__text font-josefin">Night <br> arcade</span>
+            </a>
+            <a href="#" class="cards__item">
+                <span class="cards__text font-josefin">Soccer <br> team VR</span>
+            </a>
+            <a href="#" class="cards__item">
+                <span class="cards__text font-josefin">The <br> grid</span>
+            </a>
+            <a href="#" class="cards__item">
+                <span class="cards__text font-josefin">From up <br> above VR</span>
+            </a>
+            <a href="#" class="cards__item">
+                <span class="cards__text font-josefin">Pocket <br> borealis</span>
+            </a>
+            <a href="#" class="cards__item">
+                <span class="cards__text font-josefin">The <br> curiosity</span>
+            </a>
+            <a href="#" class="cards__item">
+                <span class="cards__text font-josefin">Make it <br> fisheye</span>
+            </a>
+        </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="footer__container">
+        <a class="footer__link" href="#">
+            <img class="logo" src="images/logo.svg" alt="loopstudios home">
+        </a>
+        <nav class="footer__navigation navigation" aria-label="main menu">
+            <ul class="navigation__list">
+                <li class="navigation__item">
+                    <a class="link navigation__link" href="#" aria-current="page">About</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="link navigation__link" href="#">Careers</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="link navigation__link" href="#">Events</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="link navigation__link" href="#">Products</a>
+                </li>
+                <li class="navigation__item">
+                    <a class="link navigation__link" href="#">Support</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <div class="footer__social-media social-media">
+        <div class="social-media__container">
+            <a href="#" class="social-media__link">
+                <img class="social-media__icon" src="images/icon-facebook.svg" alt="facebook">
+            </a>
+            <a href="#" class="social-media__link">
+                <img class="social-media__icon" src="images/icon-twitter.svg" alt="twitter">
+            </a>
+            <a href="#" class="social-media__link">
+                <img class="social-media__icon" src="images/icon-pinterest.svg" alt="pinterest">
+            </a>
+            <a href="#" class="social-media__link">
+                <img class="social-media__icon" src="images/icon-instagram.svg" alt="instagram">
+            </a>
+        </div>
+        <p class="social-media__text">
+            © 2021 Loopstudios. All rights reserved.
+        </p>
+    </div>
+</footer>
+</body>
+</html>
